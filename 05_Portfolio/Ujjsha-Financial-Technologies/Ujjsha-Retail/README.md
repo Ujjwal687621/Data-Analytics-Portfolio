@@ -173,6 +173,35 @@ The final Power BI report contains five interactive pages designed to support di
 - Drill-down
 - Product-level drill-through
 
+### Dashboard Gallery
+
+#### 1. Executive Summary
+
+Provides an executive-level overview of total revenue, transactions, units sold, average selling price, category performance, and cumulative revenue.
+
+![Executive Summary](./PowerBI/Screenshots/01_Executive_Summary.png)
+
+#### 2. Executive Trends
+
+Evaluates monthly revenue performance and month-over-month changes, highlighting the June revenue peak and subsequent decline through August.
+
+![Executive Trends](./PowerBI/Screenshots/02_Executive_Trends.png)
+
+#### 3. Product Performance
+
+Analyzes product rankings, top and bottom-performing products, revenue contribution, and revenue concentration across products and categories.
+
+![Product Performance](./PowerBI/Screenshots/03_Product_Performance.png)
+
+#### 4. Revenue Drivers & Business Investigation
+
+Identifies the primary category-level and product-level contributors to the August revenue decline and translates analytical findings into targeted management recommendations.
+
+![Revenue Drivers and Business Investigation](./PowerBI/Screenshots/04_Revenue_Drivers.png)
+
+The screenshots provide static previews of the completed Power BI report. Interactive filtering, drill-down, and drill-through functionality are available in the downloadable Power BI file.
+
+
 ### Report Downloads
 
 - [Final Power BI Report (.pbix)](./PowerBI/Ujjsha_Retail_Dashboard_Final.pbix)
