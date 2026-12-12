@@ -1,26 +1,76 @@
-# Ujjsha Retail — Portfolio Project #1
+# Ujjsha Retail — Sales Performance & Revenue Driver Analysis
 
-## Executive Sales Performance & Revenue Driver Analysis
+An end-to-end retail analytics and business intelligence project focused on revenue performance, product concentration, sales trends, and revenue driver investigation.
 
-**Project Type:** Data Analytics / Business Intelligence  
-**Industry:** Retail  
-**Tools:** SQL, Excel, Power BI, DAX, Git/GitHub 
-**Status:** Complete
+| Project Information | Details |
+|---|---|
+| Industry | Retail |
+| Project Type | Independent Data Analytics & Business Intelligence Project |
+| Tools | SQL, PostgreSQL, Excel, Power BI, Power Query, DAX, Git/GitHub |
+| Analysis Period | May – August 2026 |
+| Dataset | Simulated Retail Sales Data |
+| Status | Completed |
 
 ---
 
-## Dataset
+## Executive Summary
 
-The project uses a fictional Ujjsha Retail sales dataset created for portfolio analysis.
+This project analyzes retail sales performance to identify revenue trends, evaluate product and category contributions, investigate declining revenue, and provide evidence-based recommendations for management.
 
-The dataset contains:
+The analysis covers 200 sales transactions across 25 products and five product categories, representing approximately $224.87K in simulated retail revenue.
 
-- **200 sales transactions**
-- **25 products**
-- **5 product categories**
-- Sales activity from **May through August 2026**
+An interactive five-page Power BI report was developed to communicate business performance, identify revenue drivers, and support further management investigation.
 
-The sales data includes fields such as:
+### Key Findings at a Glance
+
+| Business Metric | Result |
+|---|---:|
+| Total Revenue | $224.87K |
+| Total Transactions | 200 |
+| Total Units Sold | 742 |
+| Average Selling Price per Unit | $303.06 |
+| Average Items per Transaction | 3.71 |
+| Highest Monthly Revenue | $84.75K — June |
+| August Month-over-Month Revenue Change | -25.66% |
+| Top 5 Product Revenue Contribution | 51.62% |
+| Computers & Networking Revenue Contribution | 68.98% |
+| Computers & Networking Contribution to Net August Decline | 90.44% |
+
+The analysis identified significant revenue concentration within Computers & Networking and established that this category accounted for the majority of the net August revenue decline.
+
+---
+
+## Business Problem
+
+Ujjsha Retail is a fictional retail business used to simulate a real-world business analytics engagement.
+
+Management wanted to understand overall sales performance, identify revenue concentration risks, and determine which products and categories were contributing to declining revenue.
+
+The analysis focused on the following business questions:
+
+- How is overall revenue performing over time?
+- Which categories generate the most revenue?
+- Which products contribute most to total revenue?
+- How concentrated is revenue across products and categories?
+- Which products and categories are driving the August revenue decline?
+- What additional information is required to determine the underlying causes?
+- What actions should management investigate next?
+
+---
+
+## Dataset Overview
+
+The project uses a simulated retail sales dataset designed to support business performance analysis.
+
+| Dataset Attribute | Description |
+|---|---|
+| Sales Transactions | 200 |
+| Products | 25 |
+| Product Categories | 5 |
+| Analysis Period | May – August 2026 |
+| Data Type | Simulated Retail Sales Data |
+
+The underlying data includes fields such as:
 
 - Sale ID
 - Product ID
@@ -29,272 +79,345 @@ The sales data includes fields such as:
 - Sale Date
 - Quantity Sold
 
-The dataset supports analysis of revenue performance, transaction volume, units sold, product performance, category performance, and monthly sales trends.
+The dataset supports analysis of revenue, transaction volume, units sold, product performance, category performance, revenue concentration, and monthly sales trends.
 
-The dataset is fictional and was created specifically for the DA-90 portfolio project.
-
----
-
-## Project Overview
-
-Ujjsha Retail is a fictional retail business created for Portfolio Project #1 within the DA-90 Data Analytics Journey.
-
-The objective of this project was to analyze sales performance, identify the primary drivers of revenue changes, and build an interactive Power BI report that communicates actionable findings to business stakeholders.
-
-The project follows an end-to-end analytical workflow:
-
-SQL Analysis → Excel Analysis & Validation → Power BI Modeling & Visualization → Business Findings → Management Investigation
-
----
-
-## Business Problem
-
-Management wanted to understand overall sales performance and identify where revenue changes were occurring.
-
-The analysis focused on questions such as:
-
-- How is overall revenue performing?
-- Which categories generate the most revenue?
-- Which products contribute most to revenue?
-- Where are the largest changes occurring?
-- What products and categories are driving the August revenue decline?
-- What additional information is required to determine the underlying causes?
-- What should management investigate next?
-
----
-
-## Analytical Scope
-
-The analysis examined:
-
-- Revenue
-- Transactions
-- Units sold
-- Revenue per transaction
-- Revenue per unit
-- Monthly revenue trends
-- Category performance
-- Product performance
-- Revenue concentration
-- Month-over-month changes
-- Product-level revenue drivers
-- Potential areas for management investigation
+All financial results presented in this project are derived from simulated data and do not represent the performance of an actual retail business.
 
 ---
 
 ## Tools & Technologies
 
-### SQL
+| Tool | Application |
+|---|---|
+| SQL / PostgreSQL | Data querying, exploration, aggregation, and business analysis |
+| Microsoft Excel | Data preparation, validation, calculations, PivotTables, and initial reporting |
+| Power Query | Data preparation and transformation |
+| Power BI | Data modeling, interactive reporting, and dashboard development |
+| DAX | KPI calculations, time intelligence, ranking, and performance measures |
+| Git / GitHub | Version control, technical documentation, and project management |
 
-Used to query and analyze the underlying retail dataset and support business-question development.
+---
 
-### Excel
+## Analytical Workflow
 
-Used for data preparation, validation, calculations, PivotTables, dashboard development, and initial business analysis.
+The project follows an end-to-end business analytics workflow:
 
-### Power BI
+**Business Requirements → SQL Analysis → Excel Analysis & Validation → Power BI Modeling → Data Visualization → Business Insights → Management Recommendations**
 
-Used to build the final interactive business intelligence report, including:
+### 1. Business Requirements
 
-- Data modeling
-- Relationships
-- DAX measures
-- Time intelligence
+- Defined the business problem and analytical objectives.
+- Established key performance indicators.
+- Identified relevant business questions and reporting requirements.
+
+### 2. SQL Analysis
+
+- Queried and explored the underlying retail dataset.
+- Performed aggregations to support revenue and performance analysis.
+- Evaluated product and category performance.
+- Supported the development of business-focused analytical questions.
+
+### 3. Excel Analysis & Validation
+
+- Prepared and validated source data.
+- Developed calculations and PivotTables.
+- Conducted exploratory business analysis.
+- Built an initial Excel dashboard.
+- Established a foundation for Power BI reporting.
+
+### 4. Power BI Data Modeling
+
+- Established relational table relationships.
+- Developed DAX-based performance measures.
+- Implemented time-intelligence calculations.
+- Created product ranking and revenue contribution measures.
+- Developed KPIs to support executive and operational reporting.
+
+### 5. Dashboard Development
+
+- Designed an interactive five-page Power BI report.
+- Implemented filtering, drill-down, and drill-through capabilities.
+- Developed executive-level and product-level reporting views.
+- Presented revenue trends, performance changes, and revenue drivers.
+
+### 6. Business Interpretation
+
+- Identified significant revenue trends and concentration risks.
+- Investigated category-level and product-level revenue changes.
+- Distinguished observed findings from potential explanations.
+- Developed evidence-based recommendations for further investigation.
+
+---
+
+## Power BI Report
+
+The final Power BI report contains five interactive pages designed to support different levels of business analysis.
+
+| Report Page | Analytical Purpose |
+|---|---|
+| Executive Summary | High-level business performance and key performance indicators |
+| Executive Trends | Monthly revenue trends and performance changes |
+| Product Performance | Product rankings, category performance, and revenue concentration |
+| Revenue Drivers & Business Investigation | Investigation of revenue changes and their primary contributors |
+| Product Details | Detailed product-level analysis through drill-through |
+
+### Interactive Reporting Capabilities
+
 - KPI cards
 - Interactive filtering
+- DAX-based calculations
+- Time-intelligence analysis
+- Month-over-month performance analysis
+- Product ranking
+- Revenue contribution analysis
 - Drill-down
-- Drill-through
-- Business-focused report pages
+- Product-level drill-through
 
-### Git & GitHub
+### Report Downloads
 
-Used for version control, documentation, and portfolio management.
+- [Final Power BI Report (.pbix)](./PowerBI/Ujjsha_Retail_Dashboard_Final.pbix)
+- [Excel Analysis and Dashboard (.xlsx)](./Excel/Ujjsha_Retail_Project1.xlsx)
+- [Excel Dashboard Preview (.pdf)](./Ujjsha_Retail_Project1.pdf)
 
----
-
-# Key Business Findings
-
-## Overall Performance
-
-The analysis covers:
-
-- **$224.87K** in total revenue
-- **200** transactions
-- **742** units sold
-- **$303.06** average selling price
-- **3.71** average items per transaction
+Power BI Desktop is required to explore the full interactive functionality of the Power BI report.
 
 ---
 
-## Revenue Trend
+## Key Business Findings
 
-Monthly revenue was:
+### 1. Overall Sales Performance
 
-| Month  | Revenue |
-| ------ | ------: |
-| May    | $40.33K |
-| June   | $84.75K |
-| July   | $57.24K |
+The analysis identified:
+
+- **$224.87K** in total revenue.
+- **200** sales transactions.
+- **742** units sold.
+- **$303.06** average selling price per unit.
+- **3.71** average items per transaction.
+
+These metrics establish the baseline for evaluating sales performance, product contribution, and revenue trends.
+
+### 2. Monthly Revenue Performance
+
+| Month | Revenue |
+|---|---:|
+| May | $40.33K |
+| June | $84.75K |
+| July | $57.24K |
 | August | $42.55K |
 
-Revenue peaked in June before declining in July and August.
+Revenue increased by 110.16% from May to June, reaching a peak of $84.75K.
 
-August revenue declined by:
+Revenue subsequently declined in July and August.
 
-**$14.69K (-25.66%) compared with July.**
+August revenue decreased by approximately **$14.69K (-25.66%)** compared with July.
 
----
+**Business Implication:** Strong mid-period revenue growth was followed by two consecutive months of declining revenue, highlighting the need to investigate product-level and category-level performance changes.
 
-## Product Concentration
+### 3. Product Revenue Concentration
 
-The Top 5 products generated:
+The five highest-revenue products generated approximately **$116.08K**, representing **51.62% of total revenue**.
 
-**$116.08K — 51.62% of total revenue**
+| Rank | Product | Revenue |
+|---:|---|---:|
+| 1 | Mesh Wi-Fi System | $34,456.73 |
+| 2 | Ethernet Adapter | $24,833.94 |
+| 3 | Wi-Fi Extender | $20,782.00 |
+| 4 | Desktop Computer | $18,036.72 |
+| 5 | Workstation | $17,970.25 |
 
-The highest-revenue products were:
+**Business Implication:** More than half of total revenue was concentrated among five products, creating potential exposure to changes in demand, pricing, or product availability.
 
-1. Mesh Wifi System — $34,456.73
-2. Ethernet Adapter — $24,833.94
-3. Wi-Fi Extender — $20,782.00
-4. Desktop Computer — $18,036.72
-5. Workstation — $17,970.25
+### 4. Category Revenue Concentration
 
-Computer and Networking generated:
+Computers & Networking generated **68.98% of total revenue**.
 
-**68.98% of total revenue.**
+**Business Implication:** Revenue performance was heavily dependent on a single product category. Changes within this category could have a significant impact on overall business performance.
 
----
+### 5. August Revenue Decline
 
-## August Revenue Decline
-
-Computer and Networking accounted for:
-
-**90.44% of the net August revenue decline.**
+Computers & Networking accounted for **90.44% of the net August revenue decline**.
 
 The largest product-level declines included:
 
-- Mesh Wi-Fi System — approximately -$8.5K
-- Desktop Computer — approximately -$6.9K
-- Wi-Fi Router — approximately -$1.6K
+| Product | Approximate Revenue Change |
+|---|---:|
+| Mesh Wi-Fi System | -$8.5K |
+| Desktop Computer | -$6.9K |
+| Wi-Fi Router | -$1.6K |
 
-The Office category partially offset declines elsewhere by increasing revenue by approximately $2.3K.
+The Office category partially offset revenue declines elsewhere by increasing revenue by approximately $2.3K.
 
----
+**Business Implication:** The August revenue decline was primarily concentrated within Computers & Networking, rather than being evenly distributed across the business.
 
-# Executive Insight
-
-> Revenue peaked at $84.75K in June after increasing 110.16% from May, then declined to $57.24K in July and $42.55K in August. The trend indicates strong mid-period growth followed by moderation in the subsequent two months.
-
----
-
-# Management Investigation
-
-The analysis identifies where revenue declined but does not establish a definitive cause.
-
-Management should investigate:
-
-- Inventory availability
-- Stockouts
-- Pricing changes
-- Promotions and discounts
-- Customer purchasing behavior
-- Product mix
-- Competitive pricing
-- Product demand
-
-Particular attention should be given to the Mesh Wi-Fi System and Desktop Computer because they were major contributors to the observed decline.
+Management should prioritize investigating the products that contributed most significantly to the decline.
 
 ---
 
-# Recommended Next Step
+## Management Recommendations
 
-For the Mesh Wi-Fi System, management should conduct a competitive pricing analysis.
+### 1. Investigate Inventory Availability
 
-If Ujjsha's price is materially higher than comparable competitors, a temporary targeted price reduction or promotional offer could be evaluated as a controlled experiment.
+Review historical inventory levels, replenishment activity, and stockout records for high-revenue products, particularly the Mesh Wi-Fi System and Desktop Computer.
 
-The experiment should measure:
+### 2. Evaluate Pricing and Promotional Activity
 
-**Competitor Price → Pricing Decision → Units Sold → Transaction Volume → Revenue → Gross Profit / Margin**
+Investigate historical pricing changes, promotional campaigns, discount activity, and competitor pricing to determine whether pricing-related factors may have contributed to declining revenue.
 
-Any pricing decision should consider product margin so that increased sales volume does not come at an unacceptable profitability cost.
+### 3. Analyze Product Demand and Customer Behavior
 
----
+Review customer purchasing patterns, product demand, transaction behavior, and product mix to identify potential changes in consumer preferences.
 
-# Data Limitations
+### 4. Monitor Revenue Concentration
 
-The dataset supports performance analysis and identification of potential investigation areas, but it does not establish causation.
+Establish recurring category-level and product-level performance reporting to monitor dependence on high-revenue products and identify emerging business risks.
 
-The current analysis does not include:
+### 5. Expand Profitability Analysis
 
-- Customer IDs
-- Historical inventory levels
-- Stockout dates
-- Promotion history
-- Campaign data
-- Actual discount history
-- Website or store traffic
-- Competitor pricing
-- Product cost
-- Product margin
+Incorporate product cost and gross margin data to evaluate profitability alongside revenue performance.
 
-Additional data would be required for a stronger root-cause analysis.
+Revenue growth alone does not necessarily indicate improved business profitability.
 
 ---
 
-# Power BI Report
+## Proposed Business Experiment
 
-The final Power BI report contains five pages:
+### Mesh Wi-Fi System — Competitive Pricing Analysis
 
-1. **Executive Summary**
-2. **Executive Trends**
-3. **Product Performance**
-4. **Revenue Drivers & Business Investigation**
-5. **Product Details**
+The Mesh Wi-Fi System was the highest-revenue product during the analysis period and one of the largest contributors to the August revenue decline.
 
-The report supports interactive filtering, DAX-based KPIs, time-intelligence analysis, product ranking, drill-down, and product-level drill-through.
+Management should conduct a competitive pricing analysis to determine whether the product is priced materially higher than comparable alternatives.
+
+If a meaningful pricing disadvantage is identified, management could evaluate a temporary targeted price reduction or promotional offer through a controlled experiment.
+
+### Proposed Evaluation Framework
+
+**Competitor Pricing → Pricing Decision → Units Sold → Transaction Volume → Revenue → Gross Profit / Margin**
+
+The experiment should evaluate:
+
+- Changes in units sold.
+- Changes in transaction volume.
+- Revenue performance.
+- Gross profit and product margin.
+- Whether increased sales volume offsets the reduction in selling price.
+
+The objective is to evaluate whether a pricing adjustment improves business performance without creating an unacceptable reduction in profitability.
+
+This is a proposed investigation and experiment, not a confirmed explanation for the observed revenue decline.
 
 ---
 
-## Project Files
+## Data Limitations
 
-| File                                         | Purpose                      |
-| -------------------------------------------- | ---------------------------- |
-| `Excel/Ujjsha_Retail_Project1.xlsx`          | Excel analysis and dashboard |
-| `Ujjsha_Retail_Project1.pdf`                 | Excel dashboard PDF          |
-| `PowerBI/Ujjsha_Retail_Dashboard_Final.pbix` | Final Power BI report        |
-| `PowerBI/Ujjsha_Retail_Dashboard_v1.0.pbix`  | Power BI v1.0 report         |
-| `Project1_Business_Findings.md`              | Detailed business analysis   |
-| `PowerBI/Executive_Insights.md`              | Executive trend analysis     |
-| `PowerBI/Product_Performance_Insights.md`    | Product performance analysis |
-| `PowerBI/Revenue_Drivers_Insights.md`        | Revenue driver investigation |
-| `PowerBI/Portfolio_QA.md`                    | Final portfolio QA           |
+The available dataset supports performance analysis and identification of revenue drivers but does not establish causation.
+
+The following information was not available:
+
+| Missing Data | Potential Analytical Value |
+|---|---|
+| Customer IDs | Customer segmentation and purchasing behavior |
+| Historical Inventory Levels | Inventory availability and stockout investigation |
+| Stockout Dates | Relationship between availability and revenue |
+| Promotion History | Promotional effectiveness |
+| Campaign Data | Marketing performance analysis |
+| Discount History | Pricing and discount impact |
+| Website or Store Traffic | Demand and conversion analysis |
+| Competitor Pricing | Competitive positioning |
+| Product Cost | Cost analysis |
+| Product Margin | Profitability analysis |
+
+Additional data would be required to determine whether inventory availability, pricing, customer demand, promotional activity, or other factors contributed to the observed revenue decline.
+
+Analytical findings and potential explanations are intentionally distinguished throughout the project.
+
 ---
 
-# Skills Demonstrated
+## Project Deliverables
 
-- SQL
-- Excel
-- Power BI
+| Deliverable | Description |
+|---|---|
+| [Final Power BI Report](./PowerBI/Ujjsha_Retail_Dashboard_Final.pbix) | Completed interactive five-page Power BI report |
+| [Excel Analysis Workbook](./Excel/Ujjsha_Retail_Project1.xlsx) | Data validation, calculations, PivotTables, and Excel dashboard |
+| [Excel Dashboard PDF](./Ujjsha_Retail_Project1.pdf) | Static preview of the Excel dashboard |
+| [Business Findings](./Project1_Business_Findings.md) | Detailed analytical findings and business interpretation |
+| [Executive Insights](./PowerBI/Executive_Insights.md) | Executive revenue and trend analysis |
+| [Product Performance Insights](./PowerBI/Product_Performance_Insights.md) | Product rankings and revenue concentration analysis |
+| [Revenue Driver Insights](./PowerBI/Revenue_Drivers_Insights.md) | Detailed investigation of revenue changes |
+| [Portfolio Quality Assurance](./PowerBI/Portfolio_QA.md) | Final report validation and quality assurance documentation |
+| [Power BI Report v1.0](./PowerBI/Ujjsha_Retail_Dashboard_v1.0.pbix) | Earlier report version retained for development history |
+
+---
+
+## Skills Demonstrated
+
+### Technical Analytics
+
+- SQL and PostgreSQL
+- Exploratory Data Analysis
+- Data Cleaning and Validation
+- Data Aggregation
+- Excel PivotTables
+- Power Query
+- Relational Data Modeling
 - DAX
-- Data Cleaning
-- Data Modeling
 - Time Intelligence
 - KPI Development
-- PivotTables
-- Business Analysis
+- Revenue Contribution Analysis
+- Month-over-Month Analysis
+
+### Business Intelligence
+
+- Power BI
 - Dashboard Design
 - Interactive Reporting
-- Drill-down
-- Drill-through
+- Data Visualization
+- Executive Reporting
+- Drill-down and Drill-through
+- Product Performance Analysis
+
+### Business Analysis
+
+- Business Requirements Analysis
+- Revenue Driver Investigation
+- Business Performance Evaluation
+- Analytical Problem-Solving
 - Business Storytelling
-- Data Validation
-- Root-Cause Investigation
-- Git/GitHub
+- Evidence-Based Recommendations
+- Data Limitations Assessment
+- Business Experiment Design
+
+### Project Management & Documentation
+
+- Git and GitHub
+- Version Control
+- Technical Documentation
+- Quality Assurance
 
 ---
 
-# Project Status
+## Project Conclusion
 
-**Complete — Portfolio Ready**
+This project demonstrates an end-to-end analytics workflow, from business problem definition and data validation to interactive business intelligence reporting and management recommendations.
 
-Portfolio Project #1 demonstrates an end-to-end analytics workflow from data analysis through business communication and interactive BI reporting.
+The analysis identified significant revenue concentration, quantified monthly performance changes, and established the primary product and category contributors to declining revenue.
+
+Rather than assuming causation, the project translates observed findings into targeted investigation areas and a proposed business experiment.
+
+The completed solution demonstrates the practical application of SQL, Excel, Power BI, DAX, data modeling, and business analysis to a simulated retail business scenario.
+
+---
+
+## Author
+
+**Ujjwal Poudel**
+
+Business Analysis | Data Analytics | Business Intelligence
+
+[View Full Data Analytics Portfolio](../../README.md)
+
+[GitHub Profile](https://github.com/Ujjwal687621)
+
+---
+
+*Transforming data into meaningful insights to support informed business decisions.*
