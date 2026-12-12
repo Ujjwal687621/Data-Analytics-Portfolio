@@ -79,11 +79,11 @@ A detailed analysis of the August revenue decline, highlighting category-level c
 
 ### Key Business Findings
 
-- **Revenue Concentration:** Computers & Networking accounted for 68.98% of total revenue, indicating significant dependence on a single product category.
+- **Revenue Concentration:** The Computer and Networking categories collectively accounted for 68.98% of total revenue, indicating significant revenue concentration across two product categories.
 - **Product Performance:** The five highest-revenue products contributed 51.62% of total sales.
 - **Monthly Performance:** Monthly revenue reached $84.75K in June.
 - **Revenue Decline:** August revenue decreased by 25.66% compared with July.
-- **Primary Revenue Driver:** Computers & Networking accounted for 90.44% of the net August revenue decline.
+- **Primary Revenue Drivers:** The Computer and Networking categories collectively accounted for 90.44% of the net August revenue decline.
 
 ### Business Recommendations
 
