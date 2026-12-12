@@ -414,7 +414,7 @@ The completed solution demonstrates the practical application of SQL, Excel, Pow
 
 Business Analysis | Data Analytics | Business Intelligence
 
-[View Full Data Analytics Portfolio](../../README.md)
+[View Full Data Analytics Portfolio](../../../README.md)
 
 [GitHub Profile](https://github.com/Ujjwal687621)
 
