@@ -89,7 +89,7 @@ The project uses a simulated retail dataset and follows an end-to-end business a
 - Executive insights and business recommendations
 - Project documentation and analytical limitations
 
-**[View Full Project and Deliverables](./05_Portfolio/Ujjsha-Financial-Technologies/README.md)**
+**[View Full Project and Deliverables](./05_Portfolio/Ujjsha-Financial-Technologies/Ujjsha-Retail/README.md)**
 
 ---
 
