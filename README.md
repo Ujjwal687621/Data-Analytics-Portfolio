@@ -1,184 +1,207 @@
-# DA-90 Data Analytics Journey
+# Data Analytics Portfolio | Ujjwal Poudel
 
-A hands-on journey to develop practical data analytics skills through SQL, Excel, Power BI, Python, business analysis, and portfolio projects.
+## About Me
 
-## Overview
+I am an ECBA-certified business and operations professional with over four years of experience supporting enterprise fintech SaaS solutions, investigating complex business issues, validating reporting accuracy, gathering requirements, and collaborating with cross-functional teams.
 
-**DA-90 — Data Analytics Journey** is a structured, hands-on analytics program built around practical business problems and end-to-end projects.
+I hold a Bachelor's degree in Management Information Systems with a minor in Data Analytics from Webster University.
 
-This repository documents the development of data analytics skills through technical exercises, business analysis, reporting, visualization, portfolio projects, and supporting documentation.
+This portfolio showcases my independent data analytics and business intelligence projects, combining technical analysis with business problem-solving to transform data into meaningful insights and actionable recommendations.
 
-The focus is on applying tools to realistic business scenarios rather than completing isolated tutorials.
+---
 
-## Portfolio Project #1 — Ujjsha Retail
+## Technical Skills
 
-**Focus:** Sales Performance & Revenue Driver Analysis
+| Area | Tools & Capabilities |
+|---|---|
+| SQL & Databases | SQL, PostgreSQL, DBeaver, Oracle APEX |
+| Data Analysis | Excel, PivotTables, XLOOKUP, SUMIFS, exploratory data analysis |
+| Business Intelligence | Power BI, Power Query, DAX, interactive dashboards |
+| Data Modeling | Relational databases, table relationships, KPI development |
+| Business Analysis | Requirements analysis, root cause investigation, process improvement |
+| Data Quality | Data cleaning, validation, reconciliation |
+| Version Control | Git, GitHub |
 
-**Primary Tools:** SQL, Excel, Power BI, DAX
+---
 
-Portfolio Project #1 analyzes fictional retail sales data to understand revenue performance, product concentration, monthly trends, and the primary drivers of a month-over-month revenue decline.
+## Featured Portfolio Projects
 
-The project follows an end-to-end analytical workflow:
+### Project 01 — Ujjsha Retail
 
-**Business Problem → Data → Cleaning → Analysis → Modeling → Visualization → Business Findings → Management Investigation**
+**Sales Performance & Revenue Driver Analysis**
 
-### Key Findings
+**Status:** Completed
 
-- Total revenue: **$224.87K**
-- Total transactions: **200**
-- Total units sold: **742**
-- Average selling price: **$303.06**
-- Average items per transaction: **3.71**
-- Top 5 products generated **51.62%** of total revenue
-- Computer and Networking products generated **68.98%** of total revenue
-- Revenue peaked at **$84.75K in June**
-- August revenue declined to **$42.55K**, a **25.66% decrease** from July
-- Computer and Networking products accounted for **90.44% of the August net revenue decline**
+**Tools:** SQL, PostgreSQL, Excel, Power BI, Power Query, DAX
 
-The analysis identifies where revenue changed and highlights areas requiring additional business investigation. The available dataset does not include information such as inventory levels, promotions, customer-level behavior, competitor activity, costs, or margins, so causal conclusions are intentionally limited.
+**Project Type:** Independent Analytics Project
+
+### Business Objective
+
+Analyze retail sales performance to understand revenue trends, product and category performance, revenue concentration, and the primary contributors to a month-over-month revenue decline.
+
+The project uses a simulated retail dataset and follows an end-to-end business analytics workflow, from source data validation to executive reporting and business recommendations.
+
+### Project Highlights
+
+- Analyzed 200 sales transactions across 25 products and five categories.
+- Performed data exploration, cleaning, and validation.
+- Developed SQL queries to support business performance analysis.
+- Built a relational data model and DAX measures to calculate business KPIs.
+- Developed an interactive five-view Power BI dashboard.
+- Investigated revenue trends, product performance, and category-level revenue concentration.
+- Translated analytical findings into business insights and recommendations.
+
+### Key Performance Indicators
+
+| KPI | Result |
+|---|---:|
+| Total Revenue | $224.87K |
+| Total Transactions | 200 |
+| Total Units Sold | 742 |
+| Average Selling Price | $303.06 |
+| Average Items per Transaction | 3.71 |
+
+### Key Business Findings
+
+- **Revenue Concentration:** Computers & Networking accounted for 68.98% of total revenue, indicating significant dependence on a single product category.
+- **Product Performance:** The five highest-revenue products contributed 51.62% of total sales.
+- **Monthly Performance:** Monthly revenue reached $84.75K in June.
+- **Revenue Decline:** August revenue decreased by 25.66% compared with July.
+- **Primary Revenue Driver:** Computers & Networking accounted for 90.44% of the net August revenue decline.
+
+### Business Recommendations
+
+- Investigate inventory availability and potential stockouts within high-revenue product categories.
+- Evaluate pricing changes and promotional activity.
+- Examine changes in product mix and customer demand.
+- Monitor revenue concentration to identify potential business risks.
+- Establish recurring category-level and product-level performance reporting.
+- Incorporate cost and margin data into future profitability analysis.
 
 ### Project Deliverables
 
-- SQL analysis
+- SQL analysis scripts
 - Excel analysis and reporting
-- Power BI data modeling
-- DAX calculations
+- Power BI data model
+- DAX calculations and KPI measures
 - Interactive Power BI dashboard
-- Executive insights
-- Product performance analysis
-- Revenue driver analysis
-- Business findings and investigation questions
-- Data limitations and additional-data recommendations
-- Portfolio documentation
+- Executive insights and business recommendations
+- Project documentation and analytical limitations
 
-View Portfolio Project #1:
-05_Portfolio/Ujjsha-Financial-Technologies/README.md
+**[View Full Project and Deliverables](./05_Portfolio/Ujjsha-Financial-Technologies/README.md)**
 
-## Skills Demonstrated
+---
 
-### Data Analysis
+## Additional Analytical Work
 
-- SQL
-- Excel
-- Data Cleaning
-- Exploratory Analysis
-- Descriptive Analysis
-- Time-Series Analysis
-- Revenue Analysis
-- KPI Development
-- Business Performance Analysis
+This repository contains supporting analytical work covering database querying, data exploration, inventory analysis, and business performance reporting.
 
-### Business Intelligence
+| Area | Description |
+|---|---|
+| [SQL Analysis](./01_SQL/) | Database querying, data exploration, aggregations, and business-oriented SQL analysis |
+| [Inventory Analytics](./06_InventoryAnalytics/) | Inventory-focused analysis and business performance evaluation |
+| [Datasets](./08_Datasets/) | Supporting datasets used for analytical projects |
+| [Technical Documentation](./09_LearningJournal/) | Analytical methodology, technical decisions, troubleshooting, and documented findings |
+| [Changelog](./CHANGELOG.md) | Repository updates and project development milestones |
 
-- Power BI
-- DAX
-- Data Modeling
-- Interactive Dashboards
-- Drill-through Analysis
-- Time Intelligence
-- Conditional Formatting
-- Executive Reporting
+---
 
-### Business Analysis
+## Analytical Methodology
 
-- Business Problem Definition
-- Root-Cause Investigation
-- Revenue Driver Analysis
-- Data Limitations
-- Additional Data Requirements
-- Business Recommendations
-- Business Storytelling
-- Stakeholder Communication
+My analytical projects follow a structured approach focused on data quality, business relevance, and clear communication.
 
-### Technical Workflow
+### 1. Define
 
-- PostgreSQL
-- DBeaver
-- Python
-- Git
-- GitHub
+Establish the business problem, analytical objectives, key questions, and relevant performance indicators.
 
-## Repository Structure
+### 2. Prepare
 
-01_SQL/
-02_Excel/
-05_Portfolio/
-06_InventoryAnalytics/
-08_Datasets/
-09_LearningJournal/
+Inspect, clean, structure, and validate source data to ensure accuracy and consistency.
 
-## Learning Journal
+### 3. Analyze
 
-The learning journal documents the progression of the DA-90 journey, including:
+Use SQL, Excel, and analytical techniques to identify trends, patterns, relationships, and performance changes.
 
-- Daily objectives
-- Technical concepts
-- Hands-on exercises
-- Business analysis
-- Project decisions
-- Troubleshooting
-- Lessons learned
-- Project milestones
+### 4. Model
 
-View Learning Journal:
-09_LearningJournal/
+Develop relational data models, analytical calculations, and business performance measures.
 
-## Analytics Workflow
+### 5. Visualize
 
-The projects in this repository follow a practical analytics workflow:
+Communicate findings through interactive dashboards, reports, and meaningful data visualizations.
 
-**1. Define the Business Problem**
+### 6. Interpret
 
-Understand the business question and identify the decisions the analysis should support.
+Evaluate analytical findings, business implications, data limitations, and potential contributing factors.
 
-**2. Prepare the Data**
+### 7. Recommend
 
-Inspect, clean, validate, and structure the available data.
+Translate findings into actionable business recommendations and identify opportunities for further investigation.
 
-**3. Analyze**
+---
 
-Use SQL, Excel, Power BI, and other analytical tools to identify trends, patterns, relationships, and performance changes.
+## Data Integrity & Analytical Limitations
 
-**4. Model**
+Projects in this portfolio use simulated or practice datasets unless otherwise stated.
 
-Build appropriate data models, calculations, KPIs, and analytical structures.
+Analytical findings are distinguished from assumptions and hypotheses. Where the available data does not establish causation, recommendations focus on further investigation rather than unsupported conclusions.
 
-**5. Visualize**
+Each project emphasizes:
 
-Present findings through clear reports and interactive dashboards.
+- Data accuracy and consistency
+- Transparent analytical methodology
+- Reproducible analysis
+- Business relevance
+- Clear communication of findings
+- Evidence-based recommendations
 
-**6. Investigate**
+---
 
-Identify potential drivers, limitations, and questions requiring additional business or operational data.
+## Professional Background
 
-**7. Communicate**
+My professional experience includes supporting enterprise fintech SaaS clients and collaborating with Product, Engineering, and Quality Assurance teams to investigate business issues and improve operational processes.
 
-Translate analytical results into clear business findings and recommendations.
+Core areas of experience include:
 
-## Data & Project Philosophy
+- Business requirements analysis
+- Root cause investigation
+- Data and reporting validation
+- Operational process improvement
+- User acceptance testing (UAT)
+- Stakeholder communication
+- Cross-functional collaboration
+- Financial and operational reporting
 
-Projects in this repository use fictional or practice datasets unless otherwise stated.
+This business-oriented background informs my approach to analytics, with an emphasis on understanding business problems, validating information, and delivering meaningful insights.
 
-The objective is not simply to demonstrate that a tool can produce a result. Each project emphasizes:
+---
 
-- Business context
-- Analytical reasoning
-- Data validation
-- Clear documentation
-- Appropriate interpretation
-- Honest treatment of limitations
-- Actionable business questions
+## Education & Certifications
 
-Where the available data cannot establish causation, the analysis distinguishes between observed patterns and hypotheses requiring further investigation.
+### Education
 
-## Current Status
+**Webster University — St. Louis, Missouri**
 
-**Portfolio Project #1 — Complete and Portfolio Ready**
+- Bachelor of Science in Management Information Systems
+- Minor in Data Analytics
+- GPA: 3.95
 
-The repository will continue to expand with additional analytics projects and technical skills as the DA-90 journey progresses.
+### Professional Certifications
 
-## Repository Purpose
+- Entry Certificate in Business Analysis (ECBA) — International Institute of Business Analysis (IIBA)
+- Google Data Analytics Professional Certificate
 
-This repository serves as a practical record of the development of data analytics capabilities through hands-on work.
+---
 
-It brings together technical analysis, business problem solving, visualization, documentation, and portfolio development in one continuous analytics journey.
+## Connect
+
+**Ujjwal Poudel**
+
+Business Analysis | Data Analytics | Business Intelligence
+
+[GitHub Profile](https://github.com/Ujjwal687621)
+
+---
+
+*Transforming data into meaningful insights to support informed business decisions.*
