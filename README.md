@@ -52,6 +52,21 @@ The project uses a simulated retail dataset and follows an end-to-end business a
 - Investigated revenue trends, product performance, and category-level revenue concentration.
 - Translated analytical findings into business insights and recommendations.
 
+### Power BI Dashboard Preview
+
+#### Executive Summary
+
+An executive-level overview of sales performance, revenue distribution, transaction volume, and key business performance indicators.
+
+![Executive Summary](./05_Portfolio/Ujjsha-Financial-Technologies/Ujjsha-Retail/PowerBI/Screenshots/01_Executive_Summary.png)
+
+#### Revenue Drivers & Business Investigation
+
+A detailed analysis of the August revenue decline, highlighting category-level contributions, product-level performance changes, and recommended areas for management investigation.
+
+![Revenue Drivers](./05_Portfolio/Ujjsha-Financial-Technologies/Ujjsha-Retail/PowerBI/Screenshots/04_Revenue_Drivers.png)
+
+
 ### Key Performance Indicators
 
 | KPI | Result |
