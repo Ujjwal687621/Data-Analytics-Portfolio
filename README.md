@@ -58,13 +58,13 @@ The project uses a simulated retail dataset and follows an end-to-end business a
 
 An executive-level overview of sales performance, revenue distribution, transaction volume, and key business performance indicators.
 
-![Executive Summary](./05_Portfolio/Ujjsha-Financial-Technologies/Ujjsha-Retail/PowerBI/Screenshots/01_Executive_Summary.png)
+![Executive Summary](./Projects/Ujjsha-Retail-Sales-Analysis/PowerBI/Screenshots/01_Executive_Summary.png)
 
 #### Revenue Drivers & Business Investigation
 
 A detailed analysis of the August revenue decline, highlighting category-level contributions, product-level performance changes, and recommended areas for management investigation.
 
-![Revenue Drivers](./05_Portfolio/Ujjsha-Financial-Technologies/Ujjsha-Retail/PowerBI/Screenshots/04_Revenue_Drivers.png)
+![Revenue Drivers](./Projects/Ujjsha-Retail-Sales-Analysis/PowerBI/Screenshots/04_Revenue_Drivers.png)
 
 
 ### Key Performance Indicators
@@ -104,7 +104,7 @@ A detailed analysis of the August revenue decline, highlighting category-level c
 - Executive insights and business recommendations
 - Project documentation and analytical limitations
 
-**[View Full Project and Deliverables](./05_Portfolio/Ujjsha-Financial-Technologies/Ujjsha-Retail/README.md)**
+**[View Full Project and Deliverables](./Projects/Ujjsha-Retail-Sales-Analysis/README.md)**
 
 ---
 
@@ -114,10 +114,10 @@ This repository contains supporting analytical work covering database querying, 
 
 | Area | Description |
 |---|---|
-| [SQL Analysis](./01_SQL/) | Database querying, data exploration, aggregations, and business-oriented SQL analysis |
-| [Inventory Analytics](./06_InventoryAnalytics/) | Inventory-focused analysis and business performance evaluation |
-| [Datasets](./08_Datasets/) | Supporting datasets used for analytical projects |
-| [Technical Documentation](./09_LearningJournal/) | Analytical methodology, technical decisions, troubleshooting, and documented findings |
+| [SQL Analysis](./SQL/) | Database querying, data exploration, aggregations, and business-oriented SQL analysis |
+| [Inventory Analytics](./Inventory-Analytics/) | Inventory-focused analysis and business performance evaluation |
+| [Datasets](./Datasets/) | Supporting datasets used for analytical projects |
+| [Technical Documentation](./Technical-Documentation/) | Analytical methodology, technical decisions, troubleshooting, and documented findings |
 | [Changelog](./CHANGELOG.md) | Repository updates and project development milestones |
 
 ---
